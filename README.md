@@ -64,7 +64,8 @@ Election data is traditionally massive and fragmented. It is difficult to answer
 
 ## 📸 SQL Execution Preview
 
-<img width="1384" alt="SQL Election Query Result" src="https://github.com/user-attachments/assets/your-image-id-here" />
+<img width="1263" height="937" alt="project ER diagram photo" src="https://github.com/user-attachments/assets/0864e611-51fb-4093-8d84-82325f3cff77" />
+
 
 ---
 
